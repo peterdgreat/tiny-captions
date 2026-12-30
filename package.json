@@ -1,0 +1,43 @@
+{
+  "name": "tiny-captions",
+  "version": "1.0.0",
+  "description": "Accessible captioned audio player and transcript tools with optional on-device speech recognition through TinyASR. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Peter Ajayi",
+  "homepage": "https://peterajayi.pages.dev/captions/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/peterdgreat/tiny-captions.git"
+  },
+  "main": "./src/core.js",
+  "exports": {
+    ".": "./src/core.js",
+    "./core": "./src/core.js",
+    "./element": "./src/captioned-audio.js",
+    "./tinyasr": "./src/tinyasr.js",
+    "./react": "./src/react.js",
+    "./worker": "./src/tinyasr-worker.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "captions",
+    "subtitles",
+    "srt",
+    "vtt",
+    "accessibility",
+    "transcription",
+    "tinyasr",
+    "web-components",
+    "react",
+    "on-device",
+    "speech-to-text"
+  ]
+}
